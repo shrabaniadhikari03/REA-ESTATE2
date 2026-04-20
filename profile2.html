@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="EstateLegacy Profile - Secure Client Dashboard" />
+    <title>Dashboard Profile Dark | EstateLegacy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="dashboard-body dark-theme">
+
+    <!-- Mobile Header for Sidebar Toggle -->
+    <div class="d-md-none p-3 border-bottom d-flex justify-content-between align-items-center mobile-header-dark">
+        <div>
+            <span class="fs-5 fw-bold site-brand">EstateLegacy</span>
+        </div>
+        <button class="btn border-0" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu"
+            aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-3"></i>
+        </button>
+    </div>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Sidebar Navigation -->
+            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block dashboard-sidebar collapse">
+                <div class="position-sticky px-3 pt-md-2 h-100 d-flex flex-column">
+                    <div class="d-none d-md-block mb-4 ps-3 mt-2">
+                        <span class="fs-5 fw-bold site-brand d-block text-white">EstateLegacy</span>
+                        <span class="brand-suite">Management Suite</span>
+                    </div>
+
+                    <ul class="nav flex-column sidebar-nav mt-4">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">
+                                <i class="bi bi-person-gear"></i>
+                                Account
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="bi bi-grid"></i>
+                                Overview
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="bi bi-building"></i>
+                                Properties
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="bi bi-receipt"></i>
+                                Transactions
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="bi bi-people"></i>
+                                Clients
+                            </a>
+                        </li>
+                        <li class="nav-item mt-2">
+                            <a class="nav-link" href="#">
+                                <i class="bi bi-question-circle"></i>
+                                Support
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="mt-auto sidebar-nav mb-4">
+                        <a href="#" class="btn btn-new-listing d-flex">
+                            <i class="bi bi-plus-lg"></i>
+                            Add New Listing
+                        </a>
+                        <a class="nav-link logout-link d-flex align-items-center gap-2 ps-3 fw-semibold text-white mt-3"
+                            href="login.html" style="font-size:0.95rem;">
+                            <i class="bi bi-box-arrow-right fs-5"></i>
+                            Logout
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="col-md-9 ms-sm-auto col-lg-10 dashboard-main">
+
+                <!-- Top Search Bar -->
+                <div class="search-bar-container border-bottom border-secondary border-opacity-25 pb-3 pt-3">
+                    <div class="search-wrapper">
+                        <i class="bi bi-search"></i>
+                        <input type="text" placeholder="Search analytics..." />
+                    </div>
+                    <div class="header-icons">
+                        <i class="bi bi-bell"></i>
+                        <i class="bi bi-gear"></i>
+                    </div>
+                </div>
+
+                <!-- Profile Header Section -->
+                <div class="profile-header-sec mt-4">
+                    <div class="profile-avatar-container">
+                        <img src="./img/profile-imgg.png" alt="Alexandra Williams" class="profile-avatar" />
+                        <div class="avatar-cam-btn">
+                            <i class="bi bi-camera"></i>
+                        </div>
+                    </div>
+
+                    <div class="profile-info-header">
+                        <span class="user-badge mt-2">SUPER ADMIN</span>
+                        <h1 class="user-name-title mt-2">Alexandra Williams</h1>
+                        <p class="user-desc">
+                            Overseeing the architectural integrity and digital legacy of Estate Heritage since 2018.
+                        </p>
+                        <div class="profile-actions mt-3">
+                            <button class="btn-edit-profile">Edit Profile</button>
+                            <button class="btn-view-logs">View Activity Logs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Cards Section -->
+                <div class="dashboard-content-area ps-4 pe-4 pt-4">
+                    <div class="row g-4 mb-4">
+
+                        <!-- Personal Information Card -->
+                        <div class="col-xl-8 col-lg-7">
+                            <div class="dashboard-card dark-outline-card">
+                                <h3 class="card-title-dash">
+                                    <i class="bi bi-person"></i>
+                                    Personal Information
+                                </h3>
+
+                                <div class="info-grid">
+                                    <div>
+                                        <div class="info-label">EMAIL ADDRESS</div>
+                                        <div class="info-value">info@mrdasdev.in</div>
+                                    </div>
+                                    <div>
+                                        <div class="info-label">PHONE NUMBER</div>
+                                        <div class="info-value">+91 81001 69998</div>
+                                    </div>
+                                    <div>
+                                        <div class="info-label">PRIMARY LOCATION</div>
+                                        <div class="info-value">Bidhannagar, Kolkata, 700054</div>
+                                    </div>
+                                    <div>
+                                        <div class="info-label">EMPLOYEE ID</div>
+                                        <div class="info-value">EH-99021</div>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <div class="info-label">BIO</div>
+                                    <div class="info-bio">
+                                        Dedicated to preserving architectural history through digital modernization.
+                                        Expertise in luxury
+                                        asset management and stakeholder relations.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Security Card -->
+                        <div class="col-xl-4 col-lg-5">
+                            <div class="dashboard-card security-card light-security-card">
+                                <h3 class="card-title-dash">
+                                    <i class="bi bi-shield-check text-warning"></i>
+                                    Security
+                                </h3>
+
+                                <div class="security-box light-sec-box">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <i class="bi bi-phone security-box-icon text-dark"></i>
+                                        <div>
+                                            <div class="security-box-title">Two-Factor Auth</div>
+                                            <div class="security-box-desc">Enabled via Mobile App</div>
+                                        </div>
+                                    </div>
+                                    <div class="form-check form-switch security-toggle-container light-toggle mb-0">
+                                        <input class="form-check-input" type="checkbox" id="tfaToggle" checked>
+                                    </div>
+                                </div>
+
+                                <div class="security-box light-sec-box">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <i class="bi bi-arrow-counterclockwise security-box-icon text-dark"></i>
+                                        <div class="security-box-title">Password Reset</div>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-chevron-right text-secondary"></i>
+                                    </div>
+                                </div>
+
+                                <div class="last-login-text mt-5">
+                                    Last login: 14 mins ago from Mac (Lake Town, Kol.)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Mini Cards Row -->
+                    <div class="row g-4 mb-4 pb-4 border-bottom border-secondary border-opacity-25">
+
+                        <!-- Locale -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="mini-card dark-outline-card">
+                                <div class="mini-card-icon">
+                                    <i class="bi bi-globe"></i>
+                                </div>
+                                <h4 class="mini-card-title">Locale</h4>
+
+                                <div class="info-label">LANGUAGE</div>
+                                <select class="form-select w-100 form-select-custom shadow-none">
+                                    <option selected>English (UK)</option>
+                                    <option>English (US)</option>
+                                    <option>French</option>
+                                </select>
+
+                                <div class="info-label mt-4">TIMEZONE</div>
+                                <select class="form-select w-100 form-select-custom shadow-none">
+                                    <option selected>(GMT+00:00) Delhi</option>
+                                    <option>(GMT+01:00) London</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Notifications -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="mini-card dark-outline-card">
+                                <div class="mini-card-icon">
+                                    <i class="bi bi-bell"></i>
+                                </div>
+                                <h4 class="mini-card-title">Notifications</h4>
+
+                                <div class="form-check form-check-custom mt-4 mb-3">
+                                    <input class="form-check-input shadow-none" type="checkbox" value="" id="alertProp"
+                                        checked>
+                                    <label class="form-check-label check-label-custom" for="alertProp">
+                                        Property Alerts
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-custom mb-3">
+                                    <input class="form-check-input shadow-none" type="checkbox" value="" id="alertSys"
+                                        checked>
+                                    <label class="form-check-label check-label-custom" for="alertSys">
+                                        System Updates
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-custom mb-3">
+                                    <input class="form-check-input shadow-none" type="checkbox" value=""
+                                        id="alertWeekly">
+                                    <label class="form-check-label check-label-custom" for="alertWeekly">
+                                        Weekly Reports
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interface Style -->
+                        <div class="col-lg-4 col-md-12">
+                            <div class="mini-card dark-outline-card">
+                                <div class="mini-card-icon">
+                                    <i class="bi bi-moon"></i>
+                                </div>
+                                <h4 class="mini-card-title">Interface Style</h4>
+
+                                <div class="style-selector mt-4">
+                                    <div class="style-box">
+                                        <button class="style-btn bg-white text-dark">
+                                            <i class="bi bi-sun"></i>
+                                        </button>
+                                        <div class="style-label">LIGHT</div>
+                                    </div>
+                                    <div class="style-box">
+                                        <button class="style-btn dark active border-secondary">
+                                            <i class="bi bi-moon"></i>
+                                        </button>
+                                        <div class="style-label text-white border-0">DARK</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="dashboard-footer border-0 ps-4 pe-4 pb-4 mx-2">
+                    <div class="footer-text">
+                        Aurelian Slate Design System &bull; v2.4.0
+                    </div>
+                    <div class="action-links pt-3 pt-md-0 d-flex flex-wrap align-items-center">
+                        <a href="#" class="link-save">SAVE CHANGES</a>
+                        <a href="#" class="link-deactivate">DEACTIVATE ACCOUNT</a>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

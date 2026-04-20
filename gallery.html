@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EstateLegacy presents a curated collection of luxury properties." />
+  <title>EstateLegacy | Gallery</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- /* header start*/ -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm bg-white">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">EstateLegacy</a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mx-auto align-items-center text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-bold text-dark" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="community.html">Community</a>
+            </li>
+          </ul>
+          <!-- Login Button -->
+          <div class="d-flex align-items-center justify-content-center mt-3 mt-lg-0">
+            <a href="login.html" class="login-btn">Log in</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-5 mt-5">
+    <section class="py-5">
+      <div class="container">
+        <div class="header-text d-flex">
+          <div class="header d-flex flex-column justify-content-center">
+            <p class="sub-title">The Heritage Collection</p>
+            <h2 class="main-title">Curated Modern Estates.</h2>
+          </div>
+          <p>
+            A cinematic showcase of our most prestigious architectural
+            masterpieces across the globe.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="gallery-page-section py-5">
+      <div class="container">
+        <!-- Filter and Sort Bar -->
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-5 gap-4">
+          <div class="gallery-filters d-flex flex-wrap gap-2">
+            <a href="#all"
+              class="filter-btn active text-decoration-none px-3 py-2 rounded-5 fw-medium bg-dark text-white d-inline-flex align-items-center">
+              <i class="bi bi-grid me-2"></i>All Estates
+            </a>
+            <a href="#modernist"
+              class="filter-btn text-decoration-none px-3 py-2 rounded-5 fw-medium text-dark border d-inline-flex align-items-center"
+              style="background: #fff">
+              <i class="bi bi-building me-2"></i>Modernist
+            </a>
+            <a href="#coastal"
+              class="filter-btn text-decoration-none px-3 py-2 rounded-5 fw-medium text-dark border d-inline-flex align-items-center"
+              style="background: #fff">
+              <i class="bi bi-water me-2"></i>Coastal
+            </a>
+            <a href="#historical"
+              class="filter-btn text-decoration-none px-3 py-2 rounded-5 fw-medium text-dark border d-inline-flex align-items-center"
+              style="background: #fff">
+              <i class="bi bi-bank me-2"></i>Historical
+            </a>
+          </div>
+          <div class="gallery-sort d-flex align-items-center">
+            <span class="text-muted fw-bold tracking-wider fs-7 text-uppercase me-3">Sort by:</span>
+            <div class="dropdown">
+              <button class="btn btn-link text-dark fw-bold text-decoration-none p-0 d-flex align-items-center"
+                type="button" data-bs-toggle="dropdown">
+                Newest First <i class="bi bi-chevron-down ms-2 fs-7"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end border-0 shadow">
+                <li>
+                  <a class="dropdown-item fw-medium" href="#">Newest First</a>
+                </li>
+                <li>
+                  <a class="dropdown-item fw-medium" href="#">Price: Low to High</a>
+                </li>
+                <li>
+                  <a class="dropdown-item fw-medium" href="#">Price: High to Low</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Grid (All Estates) -->
+        <div id="all" class="gallery-section-block">
+          <div class="row g-4 mb-4">
+            <!-- Copper Canyon -->
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-md">
+                  <img src="./img/Desert Oasis-gallery.png" class="gallery-item-img w-100 h-100 object-fit-cover"
+                    alt="Copper Canyon" />
+                </div>
+                <div class="p-4 p-xl-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-4 text-dark mb-1">Copper Canyon</h3>
+                  <p class="text-muted fs-6 mb-4">Sedona, Arizona</p>
+
+                  <div class="mt-auto d-flex justify-content-between align-items-center border-top border-light pt-3">
+                    <span class="text-gold fw-bold" style="color: #c49b3f; font-size: 0.9rem">Available</span>
+                    <a href="#" class="text-muted"><i class="bi bi-heart fs-5"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Horizontal Card The Velvet Penthouse -->
+            <div class="col-lg-8 d-flex">
+              <div
+                class="gallery-item-card bg-light-soft border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column flex-md-row"
+                style="background-color: #eef2f5">
+                <div class="col-md-5 col-lg-5 position-relative h-100">
+                  <div class="h-100 gallery-img-md">
+                    <img
+                      src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2670&auto=format&fit=crop"
+                      class="gallery-item-img w-100 h-100 object-fit-cover position-absolute top-0 start-0"
+                      alt="The Velvet Penthouse" />
+                  </div>
+                </div>
+                <div class="col-md-7 col-lg-7 d-flex flex-column h-100">
+                  <div class="p-4 p-xl-5 d-flex flex-column justify-content-center h-100">
+                    <span class="text-uppercase fw-bold mb-2" style="
+                          color: #64748b;
+                          font-size: 0.8rem;
+                          letter-spacing: 1px;
+                        ">NEW RELEASE</span>
+                    <h3 class="fw-bold display-6 text-dark mb-4 lh-sm">
+                      Penthouse
+                    </h3>
+                    <p class="text-muted fs-6 mb-5 lh-lg font-inter">
+                      Experience 360-degree views of Manhattan from the
+                      tallest residential tower in the world. Fully customized
+                      interiors by award-winning designers.
+                    </p>
+                    <div class="mt-auto pt-2">
+                      <a href="#"
+                        class="text-dark fw-bold text-decoration-none border-bottom border-dark border-2 pb-1 hover-opacity transition-all d-inline-block font-inter">Book
+                        Private Viewing</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <!-- Fjord Retreat -->
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1518733057094-95b53143d2a7?q=80&w=2665&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Fjord Retreat" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">Fjord Retreat</h3>
+                  <p class="text-muted fs-6 mb-0">Bergen, Norway</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- The Cotswold Gate -->
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=2787&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="The Cotswold Gate" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">
+                    The Cotswold Gate
+                  </h3>
+                  <p class="text-muted fs-6 mb-0">Oxfordshire, UK</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kyoto Zen Minimal -->
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?q=80&w=2674&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Kyoto Zen Minimal" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">
+                    Kyoto Zen Minimal
+                  </h3>
+                  <p class="text-muted fs-6 mb-0">Setagaya, Tokyo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modernist Section -->
+        <div id="modernist" class="gallery-section-block pt-5 mt-5 border-top">
+          <h2 class="mb-4 fw-bold">Modernist Collection</h2>
+          <div class="row g-4">
+            <div class="col-lg-7 d-flex">
+              <div
+                class="gallery-item-card border-0 rounded-4 overflow-hidden position-relative w-100 shadow-sm d-flex gallery-card-xl">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2675&auto=format&fit=crop"
+                  class="gallery-item-img w-100 h-100 object-fit-cover position-absolute top-0 start-0 z-0"
+                  alt="The Obsidian Pavilion" />
+                <div class="gallery-item-overlay position-absolute bottom-0 start-0 w-100 z-1 pb-1">
+                  <div
+                    class="gallery-item-content bg-blur rounded-bottom-4 p-4 p-xl-5 d-flex justify-content-between align-items-end mx-0 mb-0">
+                    <div>
+                      <span
+                        class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase rounded-1 mb-3">Exclusive</span>
+                      <h3 class="text-white fw-bold mb-2 fs-2">
+                        The Obsidian Pavilion
+                      </h3>
+                      <p class="text-white-50 mb-0 d-flex align-items-center fs-6">
+                        <i class="bi bi-geo-alt me-2"></i> Zurich, Switzerland
+                      </p>
+                    </div>
+                    <a href="#"
+                      class="arrow-btn rounded-circle d-flex align-items-center justify-content-center text-white bg-white bg-opacity-25 border border-white border-opacity-25 transition-all outline-none text-decoration-none"
+                      style="width: 50px; height: 50px"><i class="bi bi-arrow-up-right fs-4"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-xs">
+                  <img
+                    src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2670&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Azure Horizon" />
+                </div>
+                <div class="p-4 p-xl-5 d-flex flex-column flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-baseline mb-2">
+                    <h3 class="fw-bold fs-3 text-dark mb-0">Azure Horizon</h3>
+                    <span class="fw-bold fs-5 text-gold" style="color: #c49b3f">$12.4M</span>
+                  </div>
+                  <p class="text-muted fs-6 mb-4 mt-2 lh-lg">
+                    A seamless blend of brutalist concrete and organic
+                    coastline textures.
+                  </p>
+                  <div class="mt-auto">
+                    <div class="d-flex align-items-center justify-content-between text-muted fs-7 border-top pt-4 mt-2">
+                      <span class="d-flex align-items-center font-inter"><i class="bi bi-door-open fs-5 me-2"></i>
+                        6</span>
+                      <span class="d-flex align-items-center font-inter"><i class="bi bi-droplet fs-5 me-2"></i>
+                        8</span>
+                      <span class="d-flex align-items-center font-inter"><i class="bi bi-aspect-ratio fs-5 me-2"></i>
+                        8,500
+                        sqft</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coastal Section -->
+        <div id="coastal" class="gallery-section-block pt-5 mt-5 border-top">
+          <h2 class="mb-4 fw-bold">Coastal Estates</h2>
+          <div class="row g-4">
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2670&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Azure Villa" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">Azure Villa</h3>
+                  <p class="text-muted fs-6 mb-0">Malibu, California</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?q=80&w=2787&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Oceanic Heights" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">Oceanic Heights</h3>
+                  <p class="text-muted fs-6 mb-0">Gold Coast, Australia</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-sm">
+                  <img
+                    src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2670&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="Tierra del Mar" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-5 text-dark mb-1">Tierra del Mar</h3>
+                  <p class="text-muted fs-6 mb-0">Cancun, Mexico</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Historical Section -->
+        <div id="historical" class="gallery-section-block pt-5 mt-5 border-top">
+          <h2 class="mb-4 fw-bold">Historical Manors</h2>
+          <div class="row g-4">
+            <div class="col-lg-6 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-md">
+                  <img
+                    src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2670&auto=format&fit=crop"
+                    class="gallery-item-img w-100 h-100 object-fit-cover" alt="The Grand Chateau" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-4 text-dark mb-1">
+                    The Grand Chateau
+                  </h3>
+                  <p class="text-muted fs-6 mb-4 mt-1">
+                    Loire Valley, France
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center border-top border-light pt-3">
+                    <span class="text-gold fw-bold" style="color: #c49b3f; font-size: 0.9rem">Rare Listing</span>
+                    <a href="#" class="text-muted"><i class="bi bi-arrow-right fs-5"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex">
+              <div
+                class="gallery-item-card bg-white border-0 rounded-4 overflow-hidden w-100 shadow-sm d-flex flex-column">
+                <div class="gallery-item-img-container position-relative overflow-hidden gallery-img-md">
+                  <img src="./img/English Countryside-uk.png" class="gallery-item-img w-100 h-100 object-fit-cover"
+                    alt="Victorian Legacy" />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <h3 class="fw-bold fs-4 text-dark mb-1">
+                    Victorian Legacy
+                  </h3>
+                  <p class="text-muted fs-6 mb-4 mt-1">London, UK</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center border-top border-light pt-3">
+                    <span class="text-gold fw-bold" style="color: #c49b3f; font-size: 0.9rem">Available</span>
+                    <a href="#" class="text-muted"><i class="bi bi-heart fs-5"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legacy Membership CTA Section -->
+    <section class="py-5 mb-4">
+      <div class="container">
+        <div
+          class="rounded-4 p-4 p-md-5 text-center text-white d-flex flex-column align-items-center justify-content-center"
+          style="background-color: #545f74; min-height: 450px;">
+          <span class="text-uppercase fw-bold mb-4"
+            style="color: #c49b3f; font-size: 0.85rem; letter-spacing: 2.5px; font-family: 'Inter', sans-serif;">Legacy
+            Membership</span>
+          <h2 class="cta-title mb-4">Your inheritance awaits.</h2>
+          <p class="mb-5"
+            style="color: #cbd5e1; max-width: 650px; font-size: 1.1rem; font-family: 'Inter', sans-serif; line-height: 1.7;">
+            Join our private network to receive off-market listings and early<br class="d-none d-md-block" />
+            access to global architectural milestones.
+          </p>
+          <div class="d-flex flex-column flex-sm-row gap-3">
+            <a href="#"
+              class="btn bg-white text-dark fw-bold px-4 py-3 rounded-3 border-0 transition-all font-inter shadow-sm hover-opacity"
+              style="min-width: 180px;">Join the Network</a>
+            <a href="#" class="btn text-white fw-bold px-4 py-3 rounded-3 transition-all font-inter hover-opacity"
+              style="min-width: 180px; background-color: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15);">Contact
+              an Agent</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <!-- Brand -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h4 class="fw-bold text-dark">EstateLegacy</h4>
+          <p>
+            Curating the world's most significant architectural legacies since
+            1984.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>NAVIGATION</h5>
+          <a href="about.html">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="faq.html">FAQ</a>
+          <a href="community.html">Community</a>
+        </div>
+
+        <!-- Offices -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>OUR OFFICES</h5>
+          <a href="#">Gurgaon</a>
+          <a href="#">New Delhi</a>
+          <a href="#">Assam</a>
+          <a href="#">West Bengal</a>
+        </div>
+
+        <!-- Social -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>STAY CONNECTED</h5>
+          <div class="social-icons">
+            <a href="#"><img src="./img/share.png" alt="Share" /></a>
+            <a href="#"><img src="./img/circle.png" alt="Globe" /></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center footer-bottom">
+        <p class="mb-2 mb-md-0">© 2024 EstateLegacy. All rights reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

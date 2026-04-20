@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Log in to EstateLegacy to access your private dashboard for premium property collections, estate inquiries, and portfolio updates." />
+  <title>EstateLegacy | Secure Client Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+  <header class="bg-white border-bottom">
+    <div class="container">
+      <div class="top-login d-flex justify-content-between align-items-center py-3">
+        <a href="index.html" class="navbar-brand fw-bold fs-4 text-dark site-brand">EstateLegacy</a>
+        <a href="index.html" class="back-login text-secondary text-decoration-none fw-semibold site-meta-link">BACK TO
+          HOME</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-shell flex-grow-1 d-flex align-items-center py-5">
+    <section class="banner-login w-100" aria-labelledby="login-title">
+      <div class="container">
+        <div class="auth-card row align-items-stretch bg-white shadow-sm rounded-4 overflow-hidden mx-auto">
+          <div class="auth-visual col-lg-6 d-none d-lg-block p-0">
+            <img src="./img/login-banner.jpg" class="auth-visual-image img-fluid w-100 h-100"
+              alt="Luxury estate exterior at sunset" />
+            <div class="auth-visual-overlay" aria-hidden="true"></div>
+            <div class="auth-visual-content">
+              <p class="auth-visual-title">
+                Preserve Your<br />Architectural Legacy.
+              </p>
+              <p class="auth-visual-text">
+                Access the world's most exclusive portfolio of heritage
+                properties and contemporary estates.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-12 p-4 p-md-5 d-flex align-items-center">
+            <div class="auth-content w-100 mx-auto">
+              <h1 id="login-title" class="auth-heading">Sign Up</h1>
+              <p class="auth-intro">
+                If you are new user please create a new account to get all
+                updates .
+              </p>
+
+              <form class="form-div" action="#" method="post">
+                <div class="mb-4">
+                  <label class="form-label auth-label" for="email">FULL NAME</label>
+                  <input id="text" name="text" type="text" class="form-control auth-input" placeholder="name"
+                    autocomplete="name" required />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label auth-label" for="email">EMAIL ADDRESS</label>
+                  <input id="email" name="email" type="email" class="form-control auth-input"
+                    placeholder="name@example.com" autocomplete="email" required />
+                </div>
+
+                <div class="mb-4">
+                  <div class="d-flex justify-content-between mb-2">
+                    <label class="form-label auth-label mb-0" for="password">PASSWORD</label>
+                    <a href="password.html" class="small-link auth-link text-decoration-none">Forgot Password?</a>
+                  </div>
+
+                  <div class="input-group auth-input-group">
+                    <input id="password" name="password" type="password" class="form-control auth-input"
+                      autocomplete="current-password" required />
+                    <span class="input-group-text auth-input-group-text" aria-hidden="true">
+                      <i class="bi bi-eye"></i>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="form-check mb-5 mt-4 d-flex align-items-center">
+                  <input class="form-check-input auth-checkbox mt-0 me-2 border-secondary shadow-none" type="checkbox"
+                    id="remember" name="remember" />
+                  <label class="form-check-label auth-checkbox-label" for="remember">
+                    Keep me logged in
+                  </label>
+                </div>
+
+                <button type="submit" class="btn auth-submit shadow-sm">
+                  Sign up
+                </button>
+
+                <p class="auth-helper-text text-center mt-5">
+                  Already have an account?
+                  <a href="login.html" class="small-link text-dark fw-bold text-decoration-none ms-1">Log in</a>
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-top py-4 mt-auto">
+    <div class="container">
+      <div class="row align-items-center text-center text-lg-start gy-3 gy-lg-0">
+        <div class="col-lg-3">
+          <span class="fw-bold fs-6 text-dark site-brand">EstateLegacy</span>
+        </div>
+        <div class="col-lg-6 d-flex flex-wrap justify-content-center gap-3 gap-md-4">
+          <a href="#" class="text-secondary text-decoration-none fw-semibold site-footer-link">PRIVACY POLICY</a>
+          <a href="#" class="text-secondary text-decoration-none fw-semibold site-footer-link">TERMS OF SERVICE</a>
+          <a href="#" class="text-secondary text-decoration-none fw-semibold site-footer-link">ACCESSIBILITY</a>
+          <a href="#" class="text-secondary text-decoration-none fw-semibold site-footer-link">CONTACT</a>
+        </div>
+        <div class="col-lg-3 text-center text-lg-end">
+          <span class="text-secondary fw-medium site-footer-copy">&copy; 2024 EstateLegacy. All rights reserved.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
